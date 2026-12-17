@@ -349,6 +349,7 @@ export function mountJackpotGame(container) {
 
   function drawArena(cw, ch) {
     ctx.clearRect(0, 0, cw, ch);
+
     // Emerald velvet backdrop with subtle spotlight
     const bgGrad = ctx.createRadialGradient(cw * 0.52, ch * 0.32, cw * 0.05, cw * 0.5, ch * 0.5, cw * 0.72);
     bgGrad.addColorStop(0, '#134f3d');

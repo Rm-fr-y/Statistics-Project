@@ -122,7 +122,7 @@ export function mountUnoGame(container) {
 
         <div class="action-group">
           <button type="button" id="uno-deal-btn" class="btn-primary btn-primary--lg">
-            Flip Coin &amp; Deal ($50)
+            Flip Coin &amp; Deal
           </button>
           <button type="button" id="uno-rules-btn" class="btn-secondary">
             Fairness Rules
@@ -132,14 +132,10 @@ export function mountUnoGame(container) {
 
       <div id="uno-rules-panel" class="math-inspector hidden">
         <div class="math-inspector__text">
-          <h2>Engineered 50/50 Fairness Model</h2>
-          <p>
-            Standard casual Uno rules heavily favor the first mover and can produce infinite action-card lockout loops.
-            Velvet &amp; Brass Fair Uno implements balanced mathematical adjustments verified via <strong>10,000+ match Monte Carlo runs</strong>:
-          </p>
+          <h2>Why This Uno Table Is Long-Run Fair (50/50)</h2>
           <ul>
-            <li><strong>50/50 Opening Coin Flip:</strong> Alternates first-mover advantage symmetrically across sessions.</li>
-            <li><strong>Clean Discard Start:</strong> First card is guaranteed to be a number card; no Turn-0 Wild +4 prevents instant opening-turn blowouts before both seats act.</li>
+            <li><strong>50/50 Coin Flip Start:</strong> Removes static first-mover advantage across rounds.</li>
+            <li><strong>Clean Number Opening &amp; No Turn-1 Wild +4:</strong> Prevents instant opening-turn blowouts before both seats act.</li>
             <li><strong>Consecutive Skip Cap (Max 1):</strong> In 1v1, Reverse acts as Skip, but consecutive skips are capped at 1 so neither side can chain-lock the other.</li>
             <li><strong>Symmetric +2 Stacking &amp; Draw-1-and-Play:</strong> Both player and dealer follow identical rules; dealer AI inspects strictly public state (zero hand peeking).</li>
             <li><strong>Even-Money Payout:</strong> Win pays <code>2.0x</code>, deadlock tie pushes at <code>1.0x</code> &rArr; <strong>100% RTP</strong>.</li>
@@ -303,7 +299,7 @@ export function mountUnoGame(container) {
 
     // House hand (face down backs)
     const houseLen = state.hands.house.length;
-    houseCountEl.textContent = `${houseLen} ${houseLen === 1 ? 'card' : 'cards'}` Kimberly;
+    houseCountEl.textContent = `${houseLen} ${houseLen === 1 ? 'card' : 'cards'}`;
     houseUnoEl.classList.toggle('hidden', houseLen !== 1);
     const visibleBacks = Math.min(houseLen, 14);
     houseHandEl.innerHTML = Array.from({ length: visibleBacks })
